@@ -3,7 +3,7 @@
 
 using namespace std;
 
-static constexpr int InsertionThreshold = 0;
+static constexpr int InsertionThreshold = 26;
 
 template<typename T, typename Compare>
 T* median_three(T* a, T* b, T* c, Compare& comp)
